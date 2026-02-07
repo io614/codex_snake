@@ -14,7 +14,12 @@
         <p>Status: <span id="status">Running</span></p>
       </section>
 
-      <div id="grid" class="grid" aria-label="Snake board" role="grid"></div>
+      <div class="board">
+        <div id="grid" class="grid" aria-label="Snake board" role="grid"></div>
+        <div id="game-over-popup" class="game-over-popup" aria-live="polite" hidden>
+          Game Over
+        </div>
+      </div>
 
       <section class="controls" aria-label="Controls">
         <div class="dpad">

@@ -54,6 +54,43 @@ h1 {
   border: 1px solid #c9c9c9;
 }
 
+.board {
+  position: relative;
+}
+
+.game-over-popup {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(1);
+  background: rgba(20, 20, 20, 0.92);
+  color: #fff;
+  padding: 12px 20px;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  pointer-events: none;
+  animation: game-over-pop 220ms ease-out;
+}
+
+.game-over-popup[hidden] {
+  display: none;
+}
+
+@keyframes game-over-pop {
+  from {
+    transform: translate(-50%, -50%) scale(0.6);
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+}
+
 .cell {
   background: var(--grid-bg);
 }

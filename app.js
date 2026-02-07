@@ -11,6 +11,7 @@ const TICK_MS = 140;
 const gridEl = document.getElementById('grid');
 const scoreEl = document.getElementById('score');
 const statusEl = document.getElementById('status');
+const gameOverPopupEl = document.getElementById('game-over-popup');
 
 const buttons = {
   up: document.getElementById('up'),
@@ -124,6 +125,8 @@ function renderStatus() {
   } else {
     statusEl.textContent = 'Running';
   }
+
+  gameOverPopupEl.hidden = !state.gameOver;
 }
 
 function cellAt(x, y) {
