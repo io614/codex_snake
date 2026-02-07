@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Snake</h1>
+      <section class="hud" aria-label="Game info">
+        <p>Score: <span id="score">0</span></p>
+        <p>Status: <span id="status">Running</span></p>
+      </section>
+
+      <div id="grid" class="grid" aria-label="Snake board" role="grid"></div>
+
+      <section class="controls" aria-label="Controls">
+        <div class="dpad">
+          <button id="up" type="button">Up</button>
+          <button id="left" type="button">Left</button>
+          <button id="down" type="button">Down</button>
+          <button id="right" type="button">Right</button>
+        </div>
+
+        <div class="actions">
+          <button id="pause" type="button">Pause</button>
+          <button id="restart" type="button">Restart</button>
+        </div>
+      </section>
+
+      <p class="hint">Keyboard: Arrow keys or WASD. Space: pause/resume. R: restart.</p>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
